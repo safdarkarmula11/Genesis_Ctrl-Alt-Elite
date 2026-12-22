@@ -1,0 +1,34 @@
+{
+  "merchant_name": "Sai Stationers",
+  "store_address": "3 College Rd, Pune",
+  "contact_info": "+91 20 5550 3345",
+  "receipt_number": "SS-1203",
+  "date": "2026-12-12",
+  "time": "13:05",
+  "items": [
+    {
+      "name": "Notebook A5",
+      "quantity": 5,
+      "unit_price": 45.0,
+      "amount": 225.0
+    },
+    {
+      "name": "Gel Pen Pack",
+      "quantity": 2,
+      "unit_price": 60.0,
+      "amount": 120.0
+    },
+    {
+      "name": "Geometry Box",
+      "quantity": 1,
+      "unit_price": 110.0,
+      "amount": 110.0
+    }
+  ],
+  "subtotal": 455.0,
+  "discount": null,
+  "tax": 54.6,
+  "total": 509.6,
+  "payment_method": "Cash",
+  "currency": "INR"
+}

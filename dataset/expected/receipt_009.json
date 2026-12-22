@@ -1,0 +1,28 @@
+{
+  "merchant_name": "Cafe Mocha Hub",
+  "store_address": null,
+  "contact_info": null,
+  "receipt_number": "CM-3301",
+  "date": "2026-12-05",
+  "time": "19:20",
+  "items": [
+    {
+      "name": "Cold Coffee",
+      "quantity": 2,
+      "unit_price": 160.0,
+      "amount": 320.0
+    },
+    {
+      "name": "Garlic Bread",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    }
+  ],
+  "subtotal": 440.0,
+  "discount": null,
+  "tax": 22.0,
+  "total": 462.0,
+  "payment_method": "Card",
+  "currency": "INR"
+}

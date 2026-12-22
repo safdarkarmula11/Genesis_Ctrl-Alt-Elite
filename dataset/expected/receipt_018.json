@@ -1,0 +1,28 @@
+{
+  "merchant_name": "Greenleaf Pharmacy",
+  "store_address": "64 Oak Ave, Portland",
+  "contact_info": "(503) 555-0121",
+  "receipt_number": null,
+  "date": "2026-12-14",
+  "time": "09:18",
+  "items": [
+    {
+      "name": "Vitamin C 60ct",
+      "quantity": 1,
+      "unit_price": 12.99,
+      "amount": 12.99
+    },
+    {
+      "name": "Hand Sanitizer",
+      "quantity": 2,
+      "unit_price": 3.49,
+      "amount": 6.98
+    }
+  ],
+  "subtotal": 19.97,
+  "discount": null,
+  "tax": null,
+  "total": 19.97,
+  "payment_method": "Card",
+  "currency": "USD"
+}
