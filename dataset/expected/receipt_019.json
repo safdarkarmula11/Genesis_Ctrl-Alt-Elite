@@ -1,0 +1,34 @@
+{
+  "merchant_name": "Zaika Biryani House",
+  "store_address": "14 Charminar Rd, Hyderabad",
+  "contact_info": "+91 40 5550 7766",
+  "receipt_number": "ZB-2218",
+  "date": null,
+  "time": "20:45",
+  "items": [
+    {
+      "name": "Chicken Biryani",
+      "quantity": 2,
+      "unit_price": 280.0,
+      "amount": 560.0
+    },
+    {
+      "name": "Raita",
+      "quantity": 2,
+      "unit_price": 40.0,
+      "amount": 80.0
+    },
+    {
+      "name": "Gulab Jamun",
+      "quantity": 2,
+      "unit_price": 60.0,
+      "amount": 120.0
+    }
+  ],
+  "subtotal": 760.0,
+  "discount": null,
+  "tax": 38.0,
+  "total": 798.0,
+  "payment_method": "UPI",
+  "currency": "INR"
+}

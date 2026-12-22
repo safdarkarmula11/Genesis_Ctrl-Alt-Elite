@@ -1,0 +1,28 @@
+{
+  "merchant_name": "Urban Threads",
+  "store_address": "19 Fashion St, Mumbai",
+  "contact_info": "+91 22 5550 9012",
+  "receipt_number": "UT-7745",
+  "date": "2026-12-13",
+  "time": "18:22",
+  "items": [
+    {
+      "name": "Cotton Shirt",
+      "quantity": 2,
+      "unit_price": 799.0,
+      "amount": 1598.0
+    },
+    {
+      "name": "Denim Jeans",
+      "quantity": 1,
+      "unit_price": 1499.0,
+      "amount": 1499.0
+    }
+  ],
+  "subtotal": 3097.0,
+  "discount": 200.0,
+  "tax": 144.85,
+  "total": 3041.85,
+  "payment_method": "Card",
+  "currency": "INR"
+}
